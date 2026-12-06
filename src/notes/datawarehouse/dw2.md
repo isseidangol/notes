@@ -126,3 +126,58 @@ Most modern data warehouses support SQL as the primary query language. In additi
         - Analyze employee productivity or payroll anamolies
         - Executive dashboards for corporate strategy
          
+## Components of Data Warehouse
+
+### load manager:
+    Load manager is also called the front component. It performs with all the operations associated with the extraction and load of data into the warehouse. These operations include transformations to prepare the data for entering into the Data warehouse.
+
+### Warehouse manager:
+    Warehouse manager performs operations associated with the management of the data int he warehouse. It performs operations like analysis of data to ensure consistency, creation of indexes and views, generation of denormalization and aggregations, transformation and merging of source data and archiving and backing-up data.
+
+### Query Manager:
+    Query manager is also known as backend component. It performs all the operations related to the management of user queries. THe operations of this data warehouse components are direct queries to the appropriate tables for scheduling the execution of queries
+
+### End-user access tools: 
+    THis is categorized into five different groups like 1. Data reporting 2. Query tools 3. Application development tools 4. EIS tools, 5. OLAP tools and data mining tools.
+
+## APPLICATIONS
+    - Airlines
+    - Banking
+    - Healthcare
+    - Public sector
+    - Telecommunication
+    - Retail etc
+
+## ADVANTAGES
+    - Data warehouse helps to integrate many sources of data
+    - Data warehouse helps to reduce total turnaround time for analysis and reporting
+    - Restructuring and Integration make it easier for the user to use for reporting and analysis.
+    - Data warehoues allows business users to quickly access critical data from all in one place
+    - Data warehouse provides consistent information
+
+## Types of Data warehouse
+    There are three main types of Data warehouses (DWH):
+        - Enterprise Data Warehouse (EDW):
+            It provides decision support service across the enterprise.
+            It offers a unified approach for organizing and representing data. 
+            It also provide the ability to classify data according to the subject and give access according to those divisions
+        - Operational Data store (ODS):
+            An ODS iis used to store short term data or data currently in use by operational systems or applications, prior to storage in a data warehouse or datarepository. Thus, it serves as an intermediate database.
+            An ODS helps clean and organize data and ensure that it meets business and regulatory requirements. It only supports low level data and allows for the application of limited queries.
+
+## Data Mart
+    A datamart is a subset of the data warehouse. It is specially designed for a particular line of busniess such as sales, finance, sales or finance.
+    The primary purpose of datamart is to isolate or partition a smaller set of data from a whole to provide easier data access for the end consumer.
+
+### Types of data marts
+
+#### Dependent data marts
+    A dependent data mart is created from an existing enterprise data warehouse. 
+    It is the top down approach that begins with storing all business data in one central location, then extracts a clearly defined portion of the data when needed analysis.
+
+#### Independent data marts
+    An independent data mart is a stand-alone system, created without the use of a data warehouse. It focuses on one subject area or business function.
+
+#### hybrid data marts
+    A hybrid data mart combines data from an existing data warehouse and other operational source systems.
+
